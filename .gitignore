@@ -1,12 +1,22 @@
-__pycache__/
-*.pyc
-
-venv/
-.venv/
-
-.ipynb_checkpoints/
-
-data/raw/*.csv
-
-.DS_Store
+# Editor / IDE settings (personal, machine-specific)
 .vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw dataset (large, download separately - see README)
+data/raw/*
+!data/raw/.gitkeep
+
+# Streamlit local secrets
+.streamlit/secrets.toml
