@@ -1,4 +1,4 @@
-pandas
-numpy
-matplotlib
-streamlit
+pandas>=3.0,<4.0
+numpy>=2.5,<3.0
+matplotlib>=3.11,<4.0
+streamlit>=1.67,<2.0
