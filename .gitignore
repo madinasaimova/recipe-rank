@@ -1,4 +1,4 @@
-# Editor / IDE settings (personal, machine-specific)
+# Editor / IDE settings
 .vscode/
 .idea/
 
@@ -14,9 +14,9 @@ env/
 .DS_Store
 Thumbs.db
 
-# Raw dataset (large, download separately - see README)
+# Raw dataset
 data/raw/*
 !data/raw/.gitkeep
 
-# Streamlit local secrets
+# Streamlit secrets
 .streamlit/secrets.toml
