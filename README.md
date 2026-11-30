@@ -111,7 +111,11 @@ pip install -r requirements.txt
 
 ### 4. Download the data
 
-Download `RAW_interactions.csv` from the [Kaggle dataset](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions) and place it at:
+Download `RAW_interactions.csv` from the [Kaggle dataset](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions), create the folder and place the file inside it:
+
+```bash
+mkdir -p data/raw
+```
 
 ```
 data/raw/RAW_interactions.csv
